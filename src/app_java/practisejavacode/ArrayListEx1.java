@@ -1,10 +1,10 @@
-package app_java;
+package app_java.practisejavacode;
 
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-public class B {
+public class ArrayListEx1 {
     public static void main(String[] args) {
         List<String> arr=new ArrayList<>();
         arr.add("Apple");
@@ -23,7 +23,7 @@ public class B {
         numbers.add(9876543211L);
         numbers.add(9876543212L);
         numbers.add(9876543213L);
-        B b1=new B();
+        ArrayListEx1 b1=new ArrayListEx1();
 
         List<Long> m=List.of(9876543210L,9876543211L,9876543212L,9876543213L);//immutable list
         b1.addMoney(m);

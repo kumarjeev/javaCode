@@ -1,9 +1,9 @@
-package app_java;
+package app_java.practisejavacode;
 
 import java.util.LinkedList;
 import java.util.List;
 
-public class C {
+public class LinkedListEx {
     public static void main(String[] args) {
         List<String > l=new LinkedList<>();
         l.add("apple");

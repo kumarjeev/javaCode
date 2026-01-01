@@ -1,9 +1,9 @@
-package app_java;
+package app_java.practisejavacode;
 
 import java.util.ArrayList;
 import java.util.List;
 
-public class A {
+public class ArrayListEx {
     public static void main(String[] args) {
         List<String> arr=new ArrayList<>();
         arr.add("Apple");
