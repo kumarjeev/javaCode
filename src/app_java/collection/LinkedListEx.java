@@ -1,4 +1,4 @@
-package app_java.practisejavacode;
+package app_java.collection;
 
 import java.util.LinkedList;
 import java.util.List;

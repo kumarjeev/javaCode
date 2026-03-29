@@ -1,6 +1,7 @@
-package app_java.practisejavacode;
+package app_java.collection;
 
 import java.util.ArrayList;
+import java.util.Iterator;
 import java.util.List;
 
 public class ArrayListEx {
@@ -9,14 +10,16 @@ public class ArrayListEx {
         arr.add("Apple");
         arr.add("Banana");
         arr.add("Cherry");
-//        Iterator<String> val=arr.iterator();
-//        while(val.hasNext()){
-//            String s = val.next();
-//            System.out.println(s);
-//        }
-//        2nd Method to iterator
+        //1st Approach to iterator
+        Iterator<String> val=arr.iterator();
+        while(val.hasNext()){
+            String s = val.next();
+            System.out.println(s);
+        }
+        //2nd Approach to iterator
         for(String s:arr){
             System.out.println(s);
+
         }
     }
 }
